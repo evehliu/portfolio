@@ -32,7 +32,7 @@
 
 ##  Project
 
-- **[Delirium Prediction Model]** : Developed a surveillance model to predict delirium onset in patients. 
+- **Delirium Prediction Model** : Developed a surveillance model to predict delirium onset in patients. 
   
 
 ##  Education
