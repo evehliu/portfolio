@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evelyn Liu Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, plain, confident; a resume that reads like a well-set page, not a template.
+   IDEA: a printed curriculum vitae on warm paper, one column, numbers set large where they matter.
+   PICTURE: the results row: five figures from real work, set large under the name.
+   COLOUR and TYPE: warm paper #f0eee6, ink #1f1e1d, underlined links; Newsreader throughout.
+   LAYOUT: one centred column about 680px; name, results, experience, then supporting sections. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f0eee6,#1f1e1d);--ink:light-dark(#1f1e1d,#f0eee6);--soft:light-dark(#5e5c57,#b8b5ab);
+--line:light-dark(#d3d0c5,#3a3936)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 Newsreader,Georgia,serif;overflow-x:clip}
+.page{max-width:680px;margin:0 auto;padding:clamp(40px,7vw,88px) max(5vw,20px) 64px}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,52px);font-weight:700}
+h2{font-size:24px;font-weight:600;margin-top:52px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font-size:20px;font-weight:600}
+p{margin:12px 0 0}
+a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.role{font-size:22px;margin-top:6px}
+.lede{font-size:21px;margin-top:18px}
+.contact{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:16px;color:var(--soft);font-size:17px}
+.contact a{color:var(--soft)}
+.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px 28px;margin-top:40px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fig{font-size:clamp(34px,5vw,42px);font-weight:600;line-height:1;white-space:nowrap}
+.fig-l{font-size:16px;color:var(--soft);margin-top:8px;line-height:1.4}
+.job{margin-top:28px}
+.job-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.when{color:var(--soft);font-size:17px;white-space:nowrap}
+.org{font-style:italic;margin-top:2px}
+ul{margin:10px 0 0;padding-left:22px}
+li{margin-top:6px}
+li ul{margin-top:4px}
+.earlier li{margin-top:4px}
+.earlier .when{font-size:16px}
+.stack{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:8px 20px;margin-top:14px}
+.stack dt{font-weight:600}.stack dd{margin:0}
+.certs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px}
+.note{font-size:15px;color:var(--soft);font-style:italic;margin-top:56px}
+@media(max-width:600px){.stack{grid-template-columns:minmax(0,1fr);gap:2px}.stack dd{margin-bottom:12px}.when{white-space:normal}}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+  <h1>Evelyn Liu</h1>
+  <p class="role">Senior Data Analyst, Fraser Health Authority</p>
+  <p class="lede">I build the data foundations that help clinical and operational leaders make faster, better decisions: from lakehouse pipelines on Microsoft Fabric to the semantic models and dashboards people rely on.</p>
+  <p class="contact">
+    <span>Greater Vancouver, BC</span>
+    <a href="mailto:evehliu@gmail.com">evehliu@gmail.com</a>
+    <a href="https://www.linkedin.com/in/evyliu/">LinkedIn</a>
+    <a href="https://github.com/evehliu">GitHub</a>
+  </p>
+</header>
+
+<section class="results" aria-label="Selected results">
+  <div><div class="fig">Same day</div><div class="fig-l">clinical data for 1,000+ providers, down from four months</div></div>
+  <div><div class="fig">45 &rarr; 14</div><div class="fig-l">minutes of pipeline latency on a dashboard used at all 10 acute sites</div></div>
+  <div><div class="fig">$200M+</div><div class="fig-l">labour spend under one governed overtime definition</div></div>
+  <div><div class="fig">90%</div><div class="fig-l">shorter contract review across 500+ vendors</div></div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="job">
+    <div class="job-h"><h3>Senior Data Analyst</h3><span class="when">Aug 2026 to present</span></div>
+    <p class="org">Fraser Health Authority, Centre for Advanced Analytics, Data Science and Innovation</p>
+    <ul>
+      <li>Built Silver-layer patient and acute visit data objects in a Microsoft Fabric medallion lakehouse, the foundation for the next generation of analyst reporting.</li>
+      <li>Evaluated AI data agents for self-serve analytics, testing how reliably they answer leaders' questions from governed semantic models.</li>
+      <li>Analyzed bed occupancy by unit against funded capacity, working with Finance to reconcile unit and cost-centre reporting.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-h"><h3>Data Analyst</h3><span class="when">Aug 2023 to Jul 2026</span></div>
+    <p class="org">Fraser Health Authority</p>
+    <ul>
+      <li>Rebuilt the Live Occupancy Dashboard, used twice a day across all 10 acute sites, on a centralized Direct Lake semantic model. Cut pipeline latency from 45 to 14 minutes, and the build became the reference pattern for Fraser Health's move to Microsoft Fabric.</li>
+      <li>Co-developed the Advanced Analytics Platform in Power BI, cutting clinical data latency from four months to same day and delivering four condition-specific dashboards to more than 1,000 providers.</li>
+      <li>Led the CEO-initiated overtime monitoring work across $200M+ in labour spend, reconciling Payroll and ESP into one governed definition in Fabric, with year-end projections that now inform workforce planning.</li>
+      <li>Set the Silver-layer cleaning and conformance rules for the ED Visit object in Fabric, the standard behind all downstream emergency department reporting.</li>
+      <li>Built an Enterprise Risk Management solution in Power BI and Power Apps that gives Risk Management Services and the Board one view for entering and reporting risk.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-h"><h3>Contract Performance Specialist</h3><span class="when">Jan 2022 to Jul 2023</span></div>
+    <p class="org">Fraser Health Authority</p>
+    <ul>
+      <li>Built Fraser Health's first vendor financial health benchmark: a Power BI dashboard with row-level security and live credit scores across 500+ vendors, adopted into internal OKR reporting.</li>
+      <li>Cut contract review time by 90% and renewal disruptions by 30% by connecting Agiloft and DocuSign data and replacing manual workflows with live reporting.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-h"><h3>Category Manager</h3><span class="when">Oct 2016 to Sep 2021</span></div>
+    <p class="org">JYSK Canada</p>
+    <ul>
+      <li>Built a $2.5M impulse category from concept to launch in six months, owning timeline, budget, sourcing and rollout.</li>
+      <li>Replaced Excel sales, inventory and compliance reports with Power BI dashboards adopted across procurement.</li>
+    </ul>
+  </div>
+
+  <div class="job earlier">
+    <h3>Earlier</h3>
+    <ul>
+      <li>Project Buyer, Provincial Health Services Authority <span class="when">2021 to 2022</span></li>
+      <li>Merchandise Analyst, Best Buy Canada <span class="when">2014 to 2016</span></li>
+      <li>Quality Analyst, BlackBerry <span class="when">2010 to 2011</span></li>
+      <li>Survey Methodologist, Statistics Canada <span class="when">2009 to 2010</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Tech stack</h2>
+  <dl class="stack">
+    <dt>Modelling and BI</dt><dd>Power BI, DAX, Power Query, semantic models, Direct Lake, star schema, row-level security</dd>
+    <dt>Data platform</dt><dd>Microsoft Fabric, OneLake, Fabric Data Factory, Fabric data agents, Azure Synapse Analytics</dd>
+    <dt>Languages and tools</dt><dd>T-SQL, Python, Power Apps, ThoughtSpot, Azure DevOps</dd>
+    <dt>Health systems</dt><dd>MEDITECH Expanse and Client Server</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <ul class="certs">
+    <li><span>Microsoft Certified: Fabric Data Engineer Associate (DP-700)</span></li>
+    <li><span>Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)</span></li>
+    <li><span>Microsoft Certified: SQL AI Developer Associate (DP-800)</span></li>
+    <li><span>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</span></li>
+    <li><span>Microsoft Certified: AI Business Professional (AB-730)</span></li>
+    <li><span>Microsoft Certified: Azure Data Fundamentals (DP-900)</span></li>
+    <li><span>Lean Six Sigma Green Belt</span></li>
+    <li><span>Prosci Change Management Practitioner</span><span class="when">completing Dec 2026</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li>MSc, Applied Business Analytics, Boston University <span class="when">2020</span></li>
+    <li>BSc, Statistics and Mathematics, Simon Fraser University <span class="when">2013</span></li>
+  </ul>
+</section>
+
+</main>
+</body>
+</html>
