@@ -55,7 +55,7 @@ li ul{margin-top:4px}
 <header>
   <h1>Evelyn Liu</h1>
   <p class="role">Senior Data Analyst, Fraser Health Authority</p>
-  <p class="lede">I build the data foundations that help clinical and operational leaders make faster, better decisions: from lakehouse pipelines on Microsoft Fabric to the semantic models and dashboards people rely on.</p>
+  <p class="lede">Healthcare analytics engineer who builds the semantic models and T-SQL transformations behind governed Microsoft Fabric lakehouses, including the Direct Lake model adopted as Fraser Health's reference implementation for its MEDITECH-to-Fabric migration.</p>
   <p class="contact">
     <span>Greater Vancouver, BC</span>
     <a href="mailto:evehliu@gmail.com">evehliu@gmail.com</a>
@@ -68,7 +68,7 @@ li ul{margin-top:4px}
   <div><div class="fig">Same day</div><div class="fig-l">clinical data for 1,000+ providers, down from four months</div></div>
   <div><div class="fig">45 &rarr; 14</div><div class="fig-l">minutes of pipeline latency on a dashboard used at all 10 acute sites</div></div>
   <div><div class="fig">$200M+</div><div class="fig-l">labour spend under one governed overtime definition</div></div>
-  <div><div class="fig">90%</div><div class="fig-l">shorter contract review across 500+ vendors</div></div>
+  <div><div class="fig">90%</div><div class="fig-l">shorter contract review time</div></div>
 </section>
 
 <section>
@@ -78,21 +78,24 @@ li ul{margin-top:4px}
     <div class="job-h"><h3>Senior Data Analyst</h3><span class="when">Aug 2026 to present</span></div>
     <p class="org">Fraser Health Authority, Centre for Advanced Analytics, Data Science and Innovation</p>
     <ul>
-      <li>Built Silver-layer patient and acute visit data objects in a Microsoft Fabric medallion lakehouse, the foundation for the next generation of analyst reporting.</li>
-      <li>Evaluated AI data agents for self-serve analytics, testing how reliably they answer leaders' questions from governed semantic models.</li>
-      <li>Analyzed bed occupancy by unit against funded capacity, working with Finance to reconcile unit and cost-centre reporting.</li>
+      <li>Own the ThoughtSpot workstream of Fraser Health's conversational analytics evaluation, benchmarking Spotter against Microsoft Fabric data agents on the production Live Occupancy model to inform the executive go/no-go.</li>
+      <li>Assessed 39 clinical data elements (vitals, labs, risk factors, workflow) for an AI patient-prioritization model, rating accuracy, update frequency and latency and advising on build feasibility across MEDITECH Expanse and Client Server sites.</li>
+      <li>Led the Advanced Analytics Platform dashboard review (sepsis, delirium, diabetes, pneumonia, COPD) for MEDITECH Expanse Lite cutovers, validating clinical reporting through the Surrey Memorial go-live and reusing the approach for Burnaby.</li>
+      <li>Led recruitment, onboarding and mentorship of 6 co-ops, including chairing the screening and scoring process.</li>
     </ul>
   </div>
 
   <div class="job">
-    <div class="job-h"><h3>Data Analyst</h3><span class="when">Aug 2023 to Jul 2026</span></div>
+    <div class="job-h"><h3>Data Analyst</h3><span class="when">Jul 2023 to Aug 2026</span></div>
     <p class="org">Fraser Health Authority</p>
     <ul>
-      <li>Rebuilt the Live Occupancy Dashboard, used twice a day across all 10 acute sites, on a centralized Direct Lake semantic model. Cut pipeline latency from 45 to 14 minutes, and the build became the reference pattern for Fraser Health's move to Microsoft Fabric.</li>
-      <li>Co-developed the Advanced Analytics Platform in Power BI, cutting clinical data latency from four months to same day and delivering four condition-specific dashboards to more than 1,000 providers.</li>
-      <li>Led the CEO-initiated overtime monitoring work across $200M+ in labour spend, reconciling Payroll and ESP into one governed definition in Fabric, with year-end projections that now inform workforce planning.</li>
-      <li>Set the Silver-layer cleaning and conformance rules for the ED Visit object in Fabric, the standard behind all downstream emergency department reporting.</li>
-      <li>Built an Enterprise Risk Management solution in Power BI and Power Apps that gives Risk Management Services and the Board one view for entering and reporting risk.</li>
+      <li>Cut Live Occupancy pipeline latency from 45 to 14 minutes by refactoring MEDITECH source data through Bronze, Silver and Gold SQL transformations in OneLake.</li>
+      <li>Co-authored the Silver-layer cleaning and conformance rules for the ED Visit object in Fabric, now the standard for all downstream emergency department reporting at Fraser Health.</li>
+      <li>Rebuilt the Live Occupancy Dashboard (10 acute sites, twice daily) on a centralized Direct Lake model, adopted as Fraser Health's reference implementation for Fabric migration.</li>
+      <li>Co-developed the Advanced Analytics Platform in Power BI, reducing clinical data latency from four months to same day and delivering 4 condition-specific dashboards to 1,000+ providers.</li>
+      <li>Led the CEO-initiated overtime monitoring initiative covering Fraser Health's $200M+ labour spend, reconciling Payroll and ESP data into one governed definition used for workforce planning.</li>
+      <li>Built a bidirectional Enterprise Risk Management solution in Power BI and Power Apps, giving Risk Management Services and the Board a single view for risk entry and reporting.</li>
+      <li>Drove adoption of rehabilitation reporting by delivering 3 dashboards for the Rehab Network, facilitating metric-definition workshops with leaders to secure consensus and authoring self-service guides.</li>
     </ul>
   </div>
 
@@ -100,8 +103,16 @@ li ul{margin-top:4px}
     <div class="job-h"><h3>Contract Performance Specialist</h3><span class="when">Jan 2022 to Jul 2023</span></div>
     <p class="org">Fraser Health Authority</p>
     <ul>
-      <li>Built Fraser Health's first vendor financial health benchmark: a Power BI dashboard with row-level security and live credit scores across 500+ vendors, adopted into internal OKR reporting.</li>
-      <li>Cut contract review time by 90% and renewal disruptions by 30% by connecting Agiloft and DocuSign data and replacing manual workflows with live reporting.</li>
+      <li>Established Fraser Health's first vendor financial-health benchmark in Power BI (row-level security, CreditSafe API scores, 500+ vendors), adopted into internal OKR reporting.</li>
+      <li>Cut contract review time 90% by replacing manual Agiloft and DocuSign workflows with live Power Query reporting.</li>
+    </ul>
+  </div>
+
+  <div class="job">
+    <div class="job-h"><h3>Project Buyer</h3><span class="when">Sep 2021 to Jan 2022</span></div>
+    <p class="org">Provincial Health Services Authority</p>
+    <ul>
+      <li>Managed procurement of major capital equipment, including an MRI for Royal Columbian Hospital.</li>
     </ul>
   </div>
 
@@ -109,15 +120,14 @@ li ul{margin-top:4px}
     <div class="job-h"><h3>Category Manager</h3><span class="when">Oct 2016 to Sep 2021</span></div>
     <p class="org">JYSK Canada</p>
     <ul>
-      <li>Built a $2.5M impulse category from concept to launch in six months, owning timeline, budget, sourcing and rollout.</li>
-      <li>Replaced Excel sales, inventory and compliance reports with Power BI dashboards adopted across procurement.</li>
+      <li>Built JYSK's $2.5M Impulse category from concept to launch in 6 months, owning timeline, budget, sourcing and rollout to self-sustaining.</li>
+      <li>Replaced Excel-based reports with Power BI dashboards.</li>
     </ul>
   </div>
 
   <div class="job earlier">
     <h3>Earlier</h3>
     <ul>
-      <li>Project Buyer, Provincial Health Services Authority <span class="when">2021 to 2022</span></li>
       <li>Merchandise Analyst, Best Buy Canada <span class="when">2014 to 2016</span></li>
       <li>Quality Analyst, BlackBerry <span class="when">2010 to 2011</span></li>
       <li>Survey Methodologist, Statistics Canada <span class="when">2009 to 2010</span></li>
@@ -128,10 +138,9 @@ li ul{margin-top:4px}
 <section>
   <h2>Tech stack</h2>
   <dl class="stack">
-    <dt>Modelling and BI</dt><dd>Power BI, DAX, Power Query, semantic models, Direct Lake, star schema, row-level security</dd>
-    <dt>Data platform</dt><dd>Microsoft Fabric, OneLake, Fabric Data Factory, Fabric data agents, Azure Synapse Analytics</dd>
-    <dt>Languages and tools</dt><dd>T-SQL, Python, Power Apps, ThoughtSpot, Azure DevOps</dd>
-    <dt>Health systems</dt><dd>MEDITECH Expanse and Client Server</dd>
+    <dt>Visualization and modelling</dt><dd>Power BI, DAX, Power Query, semantic models, star schema, row-level security, DirectQuery</dd>
+    <dt>Data platform and engineering</dt><dd>Microsoft Fabric, OneLake, Fabric Data Factory, MEDITECH Expanse and Client Server</dd>
+    <dt>Languages and tools</dt><dd>T-SQL, Power Apps, ThoughtSpot, Azure DevOps</dd>
   </dl>
 </section>
 
@@ -145,7 +154,7 @@ li ul{margin-top:4px}
     <li><span>Microsoft Certified: AI Business Professional (AB-730)</span></li>
     <li><span>Microsoft Certified: Azure Data Fundamentals (DP-900)</span></li>
     <li><span>Lean Six Sigma Green Belt</span></li>
-    <li><span>Prosci Change Management Practitioner</span><span class="when">completing Dec 2026</span></li>
+    <li><span>Prosci Certified Change Practitioner</span></li>
   </ul>
 </section>
 
